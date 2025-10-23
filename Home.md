@@ -1,4 +1,4 @@
-# Business analysis documentation for Qwizz - a real-time competitive trivia game.
+# Business analysis documentation for Qwizz - a real-time competitive trivia game
 
 This wiki contains epics and user stories that define the product requirements and technical specifications. The corresponding implementation lives in [qwizz-app](https://github.com/danbozaru1/qwizz-app).
 
